@@ -276,6 +276,6 @@ For issues, questions, or contributions, please open an issue on GitHub.
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by [yahya mosa]**
 
 *Empowering intelligent applications with AI*
